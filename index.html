@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DS4U | Learning & Training Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    
+<!-- Modern DS4U Navbar -->
+<nav class="navbar navbar-expand-lg ds4u-navbar sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand ds4u-logo" href="#home">
+            DS4U<span>.</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#courses">Courses</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="btn btn-gradient nav-join-btn"
+                       href="#admission">
+                        Join Now →
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero-section" id="home">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Left Content -->
+            <div class="col-lg-6 hero-content">
+
+                <span class="hero-tag">
+                    ✨ LEARN • GROW • SUCCEED
+                </span>
+
+               <h1>
+                    Shape Your Skills.
+                <span class="gradient-text">
+                    Shape Your Future.
+                </span>
+                </h1>
+
+                <p>
+                    Explore industry-focused courses, develop
+                    practical skills and take the next step
+                    towards your dream career with DS4U.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#courses" class="btn btn-gradient">
+                        Explore Courses →
+                    </a>
+
+                    <a href="#about" class="btn hero-outline-btn">
+                        Discover DS4U
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h4>8+</h4>
+                        <small>Learning Courses</small>
+                    </div>
+
+                    <div>
+                        <h4>100%</h4>
+                        <small>Skill Focused</small>
+                    </div>
+
+                    <div>
+                        <h4>24/7</h4>
+                        <small>Learn Anytime</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Illustration -->
+            <div class="col-lg-6 hero-visual">
+
+                <div class="hero-illustration">
+                   
+            <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+                alt="Digital learning and technology"
+                class="hero-main-image">
+
+
+                    <div class="hero-floating-card">
+                        <span>🚀</span>
+                        <div>
+                            <strong>Keep Learning!</strong>
+                            <small>Your future starts here</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Courses Section -->
+       
+<section class="courses-section" id="courses">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="hero-tag">EXPLORE YOUR POTENTIAL</span>
+            <h2>Discover Our <span class="gradient-text">Popular Courses</span></h2>
+            <p class="section-subtitle">
+                Learn in-demand skills, build practical knowledge and prepare
+                yourself for exciting career opportunities.
+            </p>
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-6 mb-3">
+                <input type="text" id="courseSearch"
+                    class="form-control"
+                    placeholder="Search for a course...">
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <select id="categoryFilter" class="form-select">
+                    <option value="all">All Categories</option>
+                    <option value="programming">Programming</option>
+                    <option value="development">Development</option>
+                    <option value="data">Data & AI</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- 1. Web Development -->
+            <div class="col-md-6 col-lg-3 course-card" data-category="development">
+                <div class="course-card-inner">
+                    <img src="https://placehold.co/600x350/ece7ff/7654d5?text=Web+Development" class="course-image" alt="Web Development">
+                    <div class="course-category">DEVELOPMENT</div>
+                    <h5>Web Development</h5>
+                    <p>Create modern, responsive and user-friendly websites.</p>
+                    <div class="course-meta">
+                        <span>🕒 8 Weeks</span><strong>₹3,499</strong>
+                    </div>
+                    <a href="#course-details" class="btn w-100 mt-3">View Details →</a>
+                </div>
+            </div>
+
+            <!-- 2. Python Programming -->
+            <div class="col-md-6 col-lg-3 course-card" data-category="programming">
+                <div class="course-card-inner">
+                    <img src="https://placehold.co/600x350/e4f1ff/3978c5?text=Python+Programming" class="course-image" alt="Python Programming">
+                    <div class="course-category">PROGRAMMING</div>
+                    <h5>Python Programming</h5>
+                    <p>Learn Python from basics to practical programming.</p>
+                    <div class="course-meta">
+                        <span>🕒 6 Weeks</span><strong>₹2,999</strong>
+                    </div>
+                    <a href="#course-details" class="btn w-100 mt-3">View Details →</a>
+                </div>
+            </div>
+
+            <!-- 3. Java Programming -->
+            <div class="col-md-6 col-lg-3 course-card" data-category="programming">
+                <div class="course-card-inner">
+                    <img src="https://placehold.co/600x350/fff0df/d17a35?text=Java+Programming" class="course-image" alt="Java Programming">
+                    <div class="course-category">PROGRAMMING</div>
+                    <h5>Java Programming</h5>
+                    <p>Build strong programming and object-oriented skills.</p>
+                    <div class="course-meta">
+                        <span>🕒 8 Weeks</span><strong>₹3,499</strong>
+                    </div>
+                    <a href="#course-details" class="btn w-100 mt-3">View Details →</a>
+                </div>
+            </div>
+
+            <!-- 4. DSA -->
+            <div class="col-md-6 col-lg-3 course-card" data-category="programming">
+                <div class="course-card-inner">
+                    <img src="https://placehold.co/600x350/e4f5ed/31976b?text=Data+Structures" class="course-image" alt="Data Structures and Algorithms">
+                    <div class="course-category">PROGRAMMING</div>
+                    <h5>Data Structures & Algorithms</h5>
+                    <p>Improve logical thinking and problem-solving skills.</p>
+                    <div class="course-meta">
+                        <span>🕒 10 Weeks</span><strong>₹3,999</strong>
+                    </div>
+                    <a href="#course-details" class="btn w-100 mt-3">View Details →</a>
+                </div>
+            </div>
+
+            <!-- 5. Artificial Intelligence -->
+            <div class="col-md-6 col-lg-3 course-card" data-category="data">
+                <div class="course-card-inner">
+                    <img src="https://placehold.co/600x350/f0e8ff/8054c9?text=Artificial+Intelligence" class="course-image" alt="Artificial Intelligence">
+                    <div class="course-category">DATA & AI</div>
+                    <h5>Artificial Intelligence</h5>
+                    <p>Explore intelligent systems and modern AI applications.</p>
+                    <div class="course-meta">
+                        <span>🕒 8 Weeks</span><strong>₹4,499</strong>
+                    </div>
+                    <a href="#course-details" class="btn w-100 mt-3">View Details →</a>
+                </div>
+            </div>
+
+            <!-- 6. Machine Learning -->
+            <div class="col-md-6 col-lg-3 course-card" data-category="data">
+                <div class="course-card-inner">
+                    <img src="https://placehold.co/600x350/e3f4f8/32869c?text=Machine+Learning" class="course-image" alt="Machine Learning">
+                    <div class="course-category">DATA & AI</div>
+                    <h5>Machine Learning</h5>
+                    <p>Understand how machines learn from data and patterns.</p>
+                    <div class="course-meta">
+                        <span>🕒 10 Weeks</span><strong>₹4,499</strong>
+                    </div>
+                    <a href="#course-details" class="btn w-100 mt-3">View Details →</a>
+                </div>
+            </div>
+
+            <!-- 7. Data Science -->
+            <div class="col-md-6 col-lg-3 course-card" data-category="data">
+                <div class="course-card-inner">
+                    <img src="https://placehold.co/600x350/fff0f3/c6537b?text=Data+Science" class="course-image" alt="Data Science">
+                    <div class="course-category">DATA & AI</div>
+                    <h5>Data Science</h5>
+                    <p>Discover insights through data analysis and visualization.</p>
+                    <div class="course-meta">
+                        <span>🕒 10 Weeks</span><strong>₹4,299</strong>
+                    </div>
+                    <a href="#course-details" class="btn w-100 mt-3">View Details →</a>
+                </div>
+            </div>
+
+            <!-- 8. Full Stack Development -->
+            <div class="col-md-6 col-lg-3 course-card" data-category="development">
+                <div class="course-card-inner">
+                    <img src="https://placehold.co/600x350/eceeff/536dfe?text=Full+Stack+Development" class="course-image" alt="Full Stack Development">
+                    <div class="course-category">DEVELOPMENT</div>
+                    <h5>Full Stack Development</h5>
+                    <p>Learn frontend and backend web development together.</p>
+                    <div class="course-meta">
+                        <span>🕒 12 Weeks</span><strong>₹4,500</strong>
+                    </div>
+                    <a href="#course-details" class="btn w-100 mt-3">View Details →</a>
+                </div>
+            </div>
+
+        </div>
+        <p class="text-center mt-4 small text-muted">
+            *All course fees shown are illustrative sample prices.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- Dynamic Course Details Section -->
+<section class="course-details py-5 d-none" id="course-details">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="hero-tag">EXPLORE THE COURSE</span>
+            <h2 class="fw-bold mt-3">
+                Course <span class="gradient-text">Details</span>
+            </h2>
+            <p class="section-subtitle">
+                Everything you need to know before starting your learning journey.
+            </p>
+        </div>
+
+        <div class="card border-0 shadow-sm p-4 p-md-5 mx-auto"
+             style="max-width: 950px;">
+
+            <h3 class="fw-bold" id="detailTitle">Select a Course</h3>
+
+            <p class="text-secondary" id="detailDescription">
+                Click on View Details of any course to explore its information.
+            </p>
+
+            <hr>
+
+            <div class="mb-4">
+                <h5 class="fw-bold">About the Course</h5>
+                <p id="detailAbout" class="text-secondary">
+                    Course information will appear here.
+                </p>
+            </div>
+
+            <div class="mb-4">
+                <h5 class="fw-bold">Why Is It in Demand Today?</h5>
+                <p id="detailDemand" class="text-secondary">
+                    Industry demand information will appear here.
+                </p>
+            </div>
+
+            <div class="mb-4">
+                <h5 class="fw-bold">Why Should You Learn It?</h5>
+                <p id="detailWhy" class="text-secondary">
+                    Learning benefits will appear here.
+                </p>
+            </div>
+
+            <div class="mb-4">
+                <h5 class="fw-bold">Skills You Will Learn</h5>
+                <ul id="detailSkills" class="text-secondary">
+                    <li>Skills will appear here.</li>
+                </ul>
+            </div>
+
+            <div class="mb-4">
+                <h5 class="fw-bold">Course Curriculum</h5>
+                <ul id="detailCurriculum" class="text-secondary">
+                    <li>Course modules will appear here.</li>
+                </ul>
+            </div>
+
+            <div class="mb-4">
+                <h5 class="fw-bold">Career Opportunities</h5>
+                <ul id="detailCareers" class="text-secondary">
+                    <li>Career options will appear here.</li>
+                </ul>
+            </div>
+
+            <div class="mb-4">
+                <h5 class="fw-bold">Duration & Fees</h5>
+                <p id="detailDuration" class="text-secondary">
+                    Duration and fees will appear here.
+                </p>
+                <small class="text-muted">
+                    *Fees are illustrative sample prices.
+                </small>
+            </div>
+
+            <a href="#admission" class="btn btn-gradient align-self-start">
+                Enquire for Admission →
+            </a>
+
+        </div>
+    </div>
+</section>
+  
+
+
+<!-- About Us Section -->
+<section class="about-section py-5" id="about">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <!-- Left Content -->
+            <div class="col-lg-6">
+                <span class="text-primary fw-semibold">ABOUT DS4U</span>
+
+                <h2 class="fw-bold mt-3 mb-4">
+                    Empowering Students Through Quality Education
+                </h2>
+
+                <p class="text-secondary">
+                    DS4U Learning & Training Portal is designed to help
+                    learners develop practical skills and gain knowledge
+                    through industry-oriented courses.
+                </p>
+
+                <p class="text-secondary">
+                    Our goal is to make learning accessible, engaging
+                    and career-focused for every student.
+                </p>
+
+                <a href="#courses" class="btn btn-primary mt-3 px-4 py-2">
+                    Explore Courses
+                </a>
+            </div>
+
+            <!-- Right Content -->
+            <div class="col-lg-6">
+                <div class="about-box p-4 rounded-4">
+                    <div class="row g-4 text-center">
+
+                        <div class="col-6">
+                            <h2 class="fw-bold text-primary">8+</h2>
+                            <p class="text-secondary">Learning Courses</p>
+                        </div>
+
+                        <div class="col-6">
+                            <h2 class="fw-bold text-primary">100%</h2>
+                            <p class="text-secondary">Skill Focused</p>
+                        </div>
+
+                        <div class="col-6">
+                            <h2 class="fw-bold text-primary">24/7</h2>
+                            <p class="text-secondary">Learning Access</p>
+                        </div>
+
+                        <div class="col-6">
+                            <h2 class="fw-bold text-primary">1</h2>
+                            <p class="text-secondary">Learning Platform</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Contact Us Section -->
+<section class="contact-section py-5" id="contact">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="text-primary fw-semibold">GET IN TOUCH</span>
+            <h2 class="fw-bold mt-2">Contact Us</h2>
+            <p class="text-secondary">
+                Have questions? We would love to hear from you.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Contact Information -->
+            <div class="col-lg-5">
+                <div class="contact-info p-4 rounded-4 h-100">
+                    <h4 class="fw-bold mb-4">Let's Connect</h4>
+
+                    <div class="mb-4">
+                        <h6 class="fw-bold">📍 Address</h6>
+                        <p class="text-secondary">India</p>
+                    </div>
+
+                    <div class="mb-4">
+                        <h6 class="fw-bold">✉️ Email</h6>
+                        <p class="text-secondary">info@ds4u.com</p>
+                    </div>
+
+                    <div>
+                        <h6 class="fw-bold">📞 Phone</h6>
+                        <p class="text-secondary">+91 XXXXX XXXXX</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-7">
+                <form id="contactForm" class="contact-form p-4 rounded-4">
+
+                    <div class="mb-3">
+                        <label class="form-label">Your Name</label>
+                        <input type="text" class="form-control"
+                            id="contactName" placeholder="Enter your name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control"
+                            id="contactEmail" placeholder="Enter your email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Subject</label>
+                        <input type="text" class="form-control"
+                            id="contactSubject" placeholder="Enter subject">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" id="contactMessage"
+                            rows="4" placeholder="Write your message"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary px-4">
+                        Send Message
+                    </button>
+
+                    <p id="contactStatus" class="mt-3 mb-0"></p>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Admission Enquiry Section -->
+<section class="admission-section py-5" id="admission">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="text-primary fw-semibold">START YOUR JOURNEY</span>
+            <h2 class="fw-bold mt-2">Admission Enquiry</h2>
+            <p class="text-secondary">
+                Interested in learning with us? Fill out the enquiry form.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <form id="admissionForm" class="admission-form p-4 p-md-5 rounded-4">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" id="studentName"
+                                class="form-control" placeholder="Enter your name">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" id="studentEmail"
+                                class="form-control" placeholder="Enter your email">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" id="studentPhone"
+                                class="form-control" placeholder="Enter 10-digit number">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">Select Course</label>
+                            <select id="studentCourse" class="form-select">
+                                <option value="">Choose a course</option>
+                                <option>Web Development</option>
+                                <option>Python Programming</option>
+                                <option>Java Programming</option>
+                                <option>Data Structures & Algorithms</option>
+                                <option>Artificial Intelligence</option>
+                                <option>Machine Learning</option>
+                                <option>Data Science</option>
+                                <option>Full Stack Development</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label">Your Message</label>
+                            <textarea id="studentMessage" class="form-control"
+                                rows="4" placeholder="Write your enquiry"></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary px-4 py-2">
+                                Submit Enquiry
+                            </button>
+                        </div>
+
+                        <div class="col-12">
+                            <p id="admissionStatus" class="mb-0"></p>
+                        </div>
+
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer-section pt-5 pb-3">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Website Info -->
+            <div class="col-lg-4 col-md-6">
+                <h3 class="fw-bold text-white">
+                    DS4U<span class="text-primary">.</span>
+                </h3>
+
+                <p class="footer-text mt-3">
+                    Learn new skills, explore opportunities and
+                    build a successful future with DS4U Learning Portal.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-4 col-md-6">
+                <h5 class="text-white fw-bold mb-3">Quick Links</h5>
+
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#admission">Admission Enquiry</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-4 col-md-6">
+                <h5 class="text-white fw-bold mb-3">Contact Information</h5>
+
+                <p class="footer-text">📍 India</p>
+                <p class="footer-text">✉️ info@ds4u.com</p>
+                <p class="footer-text">📞 +91 XXXXX XXXXX</p>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary mt-4">
+
+        <div class="text-center footer-text">
+            <p class="mb-0">
+                © 2026 DS4U Learning Portal. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="js/script.js"></script>
+
+
+
+</body>
+</html>

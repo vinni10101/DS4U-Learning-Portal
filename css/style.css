@@ -1,0 +1,599 @@
+/* =========================================
+   DS4U LEARNING PORTAL - CLEAN STYLESHEET
+   HTML + CSS + Bootstrap 5
+========================================= */
+
+/* 1. GLOBAL DESIGN SYSTEM */
+:root {
+    --primary: #536dfe;
+    --secondary: #8054e8;
+    --accent: #ad65e8;
+    --gradient: linear-gradient(110deg, #536dfe, #8054e8, #ad65e8);
+
+    --background: #faf9f6;
+    --surface: #ffffff;
+    --heading: #202544;
+    --text: #687087;
+    --border: #eeeaf5;
+    --shadow: 0 10px 30px rgba(75, 65, 140, 0.08);
+}
+
+/* 2. RESET AND BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+}
+
+section {
+    padding: 80px 0;
+    scroll-margin-top: 85px;
+}
+
+.gradient-text {
+    background: var(--gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* 3. COMMON BUTTON */
+.btn-gradient {
+    background: var(--gradient);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-gradient:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+/* 4. NAVBAR */
+.ds4u-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(250, 249, 246, 0.95);
+    backdrop-filter: blur(12px);
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.ds4u-logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--heading);
+    letter-spacing: -1px;
+}
+
+.ds4u-logo span {
+    background: var(--gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.ds4u-navbar .nav-link {
+    color: var(--heading);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.ds4u-navbar .nav-link:hover,
+.ds4u-navbar .nav-link.active {
+    color: var(--secondary);
+}
+
+.nav-join-btn {
+    text-decoration: none;
+}
+
+/* 5. HERO SECTION */
+.hero-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 90px 0;
+    background:
+        radial-gradient(circle at 5% 10%, rgba(128, 84, 232, 0.10), transparent 25%),
+        radial-gradient(circle at 95% 85%, rgba(83, 109, 254, 0.10), transparent 28%),
+        var(--background);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-bottom: 24px;
+    border-radius: 30px;
+    background: #f0eaff;
+    color: #7952d6;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.hero-content h1 {
+    margin-bottom: 22px;
+    color: var(--heading);
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hero-content h1 .gradient-text {
+    display: block;
+}
+
+.hero-content p {
+    max-width: 500px;
+    margin-bottom: 28px;
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.hero-buttons .btn {
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.hero-outline-btn {
+    border: 1px solid #9b83e8;
+    background: #ffffff;
+    color: #7654d5;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.hero-outline-btn:hover {
+    background: #f0eaff;
+    color: #6545ce;
+}
+
+.hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 42px;
+}
+
+.hero-stats h4 {
+    margin-bottom: 4px;
+    color: #7654d5;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.hero-stats small {
+    color: var(--text);
+}
+
+.hero-visual {
+    padding: 25px;
+}
+
+.hero-illustration {
+    position: relative;
+}
+
+.hero-main-image {
+    width: 100%;
+    height: 420px;
+    padding: 12px;
+    border-radius: 28px;
+    background: #f1edff;
+    object-fit: contain;
+    box-shadow: var(--shadow);
+    transition: transform 0.4s ease;
+}
+
+.hero-main-image:hover {
+    transform: scale(1.02);
+}
+
+.hero-floating-card {
+    position: absolute;
+    bottom: 22px;
+    left: -25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-floating-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(75, 65, 140, 0.15);
+}
+
+.hero-floating-card span {
+    font-size: 27px;
+}
+
+.hero-floating-card strong,
+.hero-floating-card small {
+    display: block;
+}
+
+.hero-floating-card small {
+    margin-top: 4px;
+    color: var(--text);
+}
+
+/* 6. COURSES SECTION */
+.courses-section {
+    background: var(--surface);
+}
+
+.courses-section h2 {
+    color: var(--heading);
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.courses-section .section-subtitle {
+    max-width: 600px;
+    margin: 12px auto 35px;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* Course card outer Bootstrap column:
+   Keep this wrapper free of card padding/background. */
+.course-card {
+    height: 100%;
+}
+
+/* Actual visible card */
+.course-card-inner {
+    height: 100%;
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--surface);
+    box-shadow: 0 5px 22px rgba(75, 65, 140, 0.06);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card-inner:hover {
+    transform: translateY(-7px);
+    border-color: #d8ccff;
+    box-shadow: 0 15px 35px rgba(75, 65, 140, 0.12);
+}
+
+.course-image {
+    width: 100%;
+    height: 170px;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+.course-category {
+    color: #8054e8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.course-card-inner h5 {
+    margin: 12px 0;
+    color: var(--heading);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.course-card-inner p {
+    min-height: 65px;
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.course-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.course-meta span {
+    color: var(--text);
+}
+
+.course-meta strong {
+    color: #7654d5;
+    font-size: 17px;
+}
+
+.course-card-inner .btn {
+    padding: 10px;
+    border: 1px solid #8060df;
+    border-radius: 9px;
+    color: #7654d5;
+    font-weight: 600;
+}
+
+.course-card-inner .btn:hover {
+    background: var(--gradient);
+    color: #ffffff;
+}
+
+/* 7. COURSE DETAILS SECTION */
+.course-details {
+    background: #f5f2ff;
+}
+
+.course-details .card {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.course-details ul {
+    line-height: 2;
+}
+
+/* 8. ABOUT SECTION */
+.about-section {
+    background: var(--surface);
+}
+
+.about-section h2 {
+    color: var(--heading);
+    line-height: 1.3;
+}
+
+.about-box {
+    background: #f5f2ff;
+    box-shadow: var(--shadow);
+}
+
+.about-box h2 {
+    font-size: 36px;
+}
+
+/* 9. CONTACT SECTION */
+.contact-section {
+    background: #f5f2ff;
+}
+
+.contact-info {
+    background: #29264b;
+    color: #ffffff;
+}
+
+.contact-info p {
+    margin-bottom: 0;
+}
+
+.contact-form {
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.contact-form .form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 0.2rem rgba(128, 84, 232, 0.12);
+}
+
+/* 10. ADMISSION SECTION */
+.admission-section {
+    background: var(--surface);
+}
+
+.admission-form {
+    background: #f5f2ff;
+    box-shadow: var(--shadow);
+}
+
+.admission-form .form-control,
+.admission-form .form-select {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.admission-form .form-control:focus,
+.admission-form .form-select:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 0.2rem rgba(128, 84, 232, 0.12);
+}
+
+/* 11. FOOTER */
+.footer-section {
+    background: #29264b;
+}
+
+.footer-text {
+    color: #b8c2d6;
+    line-height: 1.8;
+}
+
+.footer-links {
+    padding: 0;
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #b8c2d6;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+/* 12. RESPONSIVE DESIGN */
+@media (max-width: 991px) {
+    .ds4u-navbar .navbar-nav {
+        align-items: flex-start !important;
+        padding: 18px 0;
+    }
+
+    .nav-join-btn {
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 45px 0;
+    }
+
+    .hero-section {
+        min-height: auto;
+        padding: 55px 0;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .hero-content p {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .hero-buttons,
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        margin-top: 30px;
+        padding: 15px;
+    }
+
+    .hero-main-image {
+        height: auto;
+        min-height: 250px;
+    }
+
+    .hero-floating-card {
+        left: 0;
+    }
+
+    .courses-section h2 {
+        font-size: 30px;
+    }
+
+    .about-box {
+        margin-top: 10px;
+    }
+
+    .contact-form,
+    .admission-form {
+        padding: 20px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 33px;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-floating-card {
+        bottom: 10px;
+        padding: 10px 14px;
+    }
+}
+
+/* Course Details Styling */
+
+.course-details {
+    background: #faf9f6;
+}
+
+.course-details .card {
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 12px 35px rgba(75, 65, 140, 0.08) !important;
+}
+
+.course-details .card h3 {
+    color: #202544;
+    margin-bottom: 15px;
+}
+
+.course-details .card h5 {
+    color: #5d55d8;
+    margin-bottom: 12px;
+}
+
+.course-details .card p,
+.course-details .card li {
+    color: #687087;
+    line-height: 1.8;
+}
+
+.course-details .card ul {
+    padding-left: 22px;
+}
+
+.course-details .card li {
+    padding: 4px 0;
+}
+
+.course-details .card hr {
+    border-color: #eeeaf5;
+    margin: 25px 0;
+}
+
+.course-details .card .mb-4 {
+    padding: 15px;
+    background: #faf9ff;
+    border-radius: 12px;
+}
+
